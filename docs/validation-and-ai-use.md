@@ -2,7 +2,7 @@
 
 ## Status and scope
 
-This is a working record, not a final submission. Codex assisted with design, code, tests and drafting; exact model/version disclosure must be completed from actual session information if available. The student has not yet reviewed every claim or approved the proposed recommendation. Real Purdue calls and the changed-input comparison are documented below. An independent clean-user cold run remains outstanding.
+This is a working record, not a final submission. Codex assisted with design, code, tests and drafting; exact model/version disclosure must be completed from actual session information if available. The student confirmed the defer/defer recommendation on December 9 but has not yet reviewed every claim in the package. Real Purdue calls and the changed-input comparison are documented below. An independent clean-user cold run remains outstanding.
 
 ## Sources, lineage and timing
 

@@ -20,7 +20,7 @@ The corporate scenario value flows to the hypothetical PATH-only portfolio loss 
 ## Not yet complete
 
 - Review the documented real Purdue calls and challenged output; assess whether the AI role is sufficiently load-bearing.
-- Upload the completed changed-input comparison and validation record to GitHub; investigate the differing prediction baseline.
+- Investigate the differing prediction baseline in the uploaded changed-input comparison and validation record.
 - Source/dated WACC repair, current data decision, full cross-component failure validation, and clean-user reproduction.
 - Committee recommendation, validation record, launch post, manifest and three videos/transcripts. Illustrative bounds and loss budget require student/instructor review.
 
