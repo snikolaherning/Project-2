@@ -2,7 +2,7 @@ Codex assisted with implementation, testing and documentation; Purdue GenAI Stud
 
 # Capstone prototype — club reserve and UiPath
 
-Early office-hours prototype; not a final submission. It reuses the Project 1 PATH model and frozen input and the Project 2 committee engine and frozen ETF inputs from local copies. The submitted source locations are [PATH research](https://github.com/snikolaherning/PATH---research) and [Project 2 committee branch](https://github.com/snikolaherning/Project-2/tree/project2-committee). File-level equality to the submitted revisions has not yet been checked. Historical inputs are dated 2026; no current prices are implied.
+Working prototype; not a final submission. It reuses the Project 1 PATH model and frozen input and the Project 2 committee engine and frozen ETF inputs. The submitted source locations are [PATH research](https://github.com/snikolaherning/PATH---research) and [Project 2 committee branch](https://github.com/snikolaherning/Project-2/tree/project2-committee). The named reused model, inputs, test, committee, portfolio and price files were checked against the submitted revisions; see [reuse audit](docs/reuse-audit.md). Historical inputs are dated 2026; no current prices are implied.
 
 From this directory, Python 3.10+:
 

@@ -7,8 +7,8 @@
 | WACC and growth | 11% and model assumptions from Project 1 | Discount forecast cash flows | Instructor explicitly found WACC unsupported; source and date components and show a combined downside; no final estimate claimed |
 | ETF prices | `Lab15 2/prices.csv`, Sept 2021–Sept 2026; source-evidence and download manifest | Arithmetic annualized monthly mean and sample covariance, frozen snapshot | ETF source retrieved October 22, later than corporate price; not a same-time backtest; review redistribution |
 | Club mandate | Project 2 committee branch and student clarification | 5% annual net objective, BIL floor, 10% drawdown limit, spending protection | Scope and hypothetical PATH sleeve need explicit policy decision; current system does not guarantee loss or spending protection |
-| Weight, sleeve budget | User-controlled prototype inputs | Multiply the modeled PATH loss by a hypothetical weight and compare against a budget | No approved weight or budget; no funding leg or full portfolio risk |
-| AI evidence | User-supplied public text, intended Purdue GenAI response | Exact-match guard and human disposition | No actual source/output/review yet; matching is not semantic validation |
+| Weight, sleeve budget | User-controlled prototype inputs | Multiply the modeled PATH loss by a hypothetical weight and compare against a budget; fund the sleeve from BIL | No approved weight or budget; other assets are held flat and full portfolio risk is not modeled |
+| AI evidence | User-supplied UiPath 2026 Form 10-K passage and actual Purdue response | Exact-match guard and human disposition | Material risk marked unresolved; quotation matching is not semantic validation |
 
 ## AskStefan competition source — December 9
 
