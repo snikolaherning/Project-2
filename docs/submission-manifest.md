@@ -8,11 +8,11 @@ The application, working documents, and locked-test evidence are on GitHub. The 
 | Visible executed output | [Output snapshot](https://github.com/snikolaherning/Project-2/blob/capstone/OUTPUT-SNAPSHOT.md) and [locked comparison](https://github.com/snikolaherning/Project-2/blob/capstone/docs/locked-test-result.md); final review pending |
 | Decision memo | [Decision memo](https://github.com/snikolaherning/Project-2/blob/capstone/docs/decision-memo.md); final review pending |
 | Validation and AI use, including locked record | [Validation and AI use](https://github.com/snikolaherning/Project-2/blob/capstone/docs/validation-and-ai-use.md); [prediction committed before test](https://github.com/snikolaherning/Project-2/commit/3f095500116882d1c12d0e62c8b5038334fcb9df) |
-| Video 1 — build and checked AI output | Not recorded; YouTube URL, title, duration, timestamps and access check pending |
+| Video 1 — build and checked AI output | [FIN439 Capstone - Video 1](https://youtu.be/afppBKbxHQ8), 4:35; timestamp index and final access check pending |
 | Video 1 transcript | Not recorded; GitHub link pending |
-| Video 2 — technical overview | Not recorded; YouTube URL, title, duration, timestamps and access check pending |
+| Video 2 — technical overview | [FIN439 Capstone - Video 2](https://youtu.be/PFOItmo5MIo), 8:40; timestamp index and final access check pending |
 | Video 2 transcript | Not recorded; GitHub link pending |
-| Video 3 — committee, opening with live app | Not recorded; YouTube URL, title, duration, timestamps and access check pending |
+| Video 3 — committee, opening with live app | [FIN439 Capstone - Video 3](https://youtu.be/YAu3CJm_WKU), 6:19; timestamp index, live-opening review and final access check pending |
 | Video 3 transcript | Not recorded; GitHub link pending |
 | Launch-post draft | [Launch post](https://github.com/snikolaherning/Project-2/blob/capstone/docs/launch-post.md); final review pending |
 | AI component pointer | [`ai_component.py`: `call_purdue`, `assess`](https://github.com/snikolaherning/Project-2/blob/capstone/ai_component.py); [`ai_guard.py`: `validate_extraction`](https://github.com/snikolaherning/Project-2/blob/capstone/ai_guard.py); [real AI evidence](https://github.com/snikolaherning/Project-2/tree/capstone/docs/evidence) |
