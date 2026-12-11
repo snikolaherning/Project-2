@@ -19,10 +19,8 @@ The corporate scenario value flows to the hypothetical PATH-only portfolio loss 
 
 ## Not yet complete
 
-- Review the documented real Purdue calls and challenged output; assess whether the AI role is sufficiently load-bearing.
-- Investigate the differing prediction baseline in the uploaded changed-input comparison and validation record.
-- Source/dated WACC repair, current data decision, full cross-component failure validation, and clean-user reproduction.
-- Committee recommendation, validation record, launch post, manifest and three videos/transcripts. Illustrative bounds and loss budget require student/instructor review.
+- Review the recorded Purdue calls, challenged output and differing changed-input prediction baseline.
+- Verify accessibility, independent cold-run evidence, the final manifest, captions and transcripts. The historical case and illustrative inputs remain as disclosed.
 
 The sidebar has bounded illustrative WACC, sleeve and budget controls and a reset. The WACC sensitivity is an exploratory model input; the original 11% assumption is not a sourced current estimate. See [executed output snapshot](OUTPUT-SNAPSHOT.md) and the [changed-input comparison](docs/locked-test-result.md); neither replaces an independent cold run.
 
@@ -38,7 +36,7 @@ The app includes a multi-turn research chat for Purdue AI and a chart comparing 
 
 The student selected a potential PATH mandate amendment and 10,000 illustrative scenarios with frozen historical data. In the app, the illustrative portfolio funds PATH from BIL in an 85% BIL / 15% VT starting mix; the app assumes other assets remain flat during the PATH shock. Actual mandate amendment, spending protection and risk limits are not established. The real recommendation remains 0% live capital.
 
-The simulation uses a fixed seed of 43900. One uniform factor moves the five operating-driver paths jointly between the existing downside, base and upside cases; an independent uniform WACC is sampled between 9% and 14%. These are analyst-chosen, uncalibrated distributions and do not represent empirical probabilities. A ±10% valuation-to-price comparison band is illustrative. All draws, including invalid cases, remain in the denominator. Run the simulation first, then ask the research assistant to discuss the summary. The model computes all values; AI text does not change model inputs, mandate rules or the decision. No live AI response has yet been produced or independently validated.
+The simulation uses a fixed seed of 43900 by default. One uniform factor moves the five operating-driver paths jointly between the existing downside, base and upside cases; an independent uniform WACC is sampled between 9% and 14% by default. These are analyst-chosen, uncalibrated distributions and do not represent empirical probabilities. A ±10% valuation-to-price comparison band is illustrative. All draws, including invalid cases, remain in the denominator. Run the simulation first, then ask the research assistant to discuss the summary. The model computes all values; AI text does not change model inputs or mandate rules. Actual Purdue responses, the quotation check and a challenged response are documented in [validation and AI use](docs/validation-and-ai-use.md).
 
 Create your own Purdue key; provide it only through a local `GENAI_API_KEY` environment variable. Do not share it with the instructor or place it in the repository. The instructor uses their own key, or the documented manual protocol if the API fails.
 

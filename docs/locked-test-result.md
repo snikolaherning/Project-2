@@ -1,6 +1,6 @@
 # Locked changed-input test result
 
-The student confirmed their prediction was independently authored with AI off. It was committed on GitHub before this test, in commit [3f095500116882d1c12d0e62c8b5038334fcb9df](https://github.com/snikolaherning/Project-2/commit/3f095500116882d1c12d0e62c8b5038334fcb9df), committed December 9, 2026 at 11:45:54 a.m. Eastern. The unchanged prediction is in [the committed record](https://github.com/snikolaherning/Project-2/blob/3f095500116882d1c12d0e62c8b5038334fcb9df/docs/locked-prediction.md). The actual comparison below was executed by Codex after verification of that commit; it was not an AI-off execution.
+The student confirmed their prediction was independently authored with AI off. It was committed on GitHub before the comparison, in commit [3f095500116882d1c12d0e62c8b5038334fcb9df](https://github.com/snikolaherning/Project-2/commit/3f095500116882d1c12d0e62c8b5038334fcb9df), committed December 9, 2026 at 11:45:54 a.m. Eastern. The unchanged prediction is in [the committed record](https://github.com/snikolaherning/Project-2/blob/3f095500116882d1c12d0e62c8b5038334fcb9df/docs/locked-prediction.md). On December 10, the student confirmed that they also ran the 11%-to-13% comparison independently with AI closed. A timestamp and saved output for that separate student run were not supplied with this confirmation. The specific outputs tabulated below come from the separately documented Codex execution after verification of the prediction commit; that execution was AI-assisted.
 
 ## Controlled comparison
 
