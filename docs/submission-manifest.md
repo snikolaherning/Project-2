@@ -12,7 +12,7 @@ The application, working documents, and locked-test evidence are on GitHub. The 
 | Video 1 transcript | Not recorded; GitHub link pending |
 | Video 2 — technical overview | [FIN439 Capstone - Video 2](https://youtu.be/PFOItmo5MIo), 8:40; timestamp index and final access check pending |
 | Video 2 transcript | Not recorded; GitHub link pending |
-| Video 3 — committee, opening with live app | [FIN439 Capstone - Video 3](https://youtu.be/YAu3CJm_WKU), 6:19; timestamp index, live-opening review and final access check pending |
+| Video 3 — committee, opening with live app | [FIN439 Capstone - Video 3, rerecorded](https://youtu.be/LbaPcAJqmtY), 5:39; timestamp index, caption verification, live-opening review and final access check pending |
 | Video 3 transcript | Not recorded; GitHub link pending |
 | Launch-post draft | [Launch post](https://github.com/snikolaherning/Project-2/blob/capstone/docs/launch-post.md); final review pending |
 | AI component pointer | [`ai_component.py`: `call_purdue`, `assess`](https://github.com/snikolaherning/Project-2/blob/capstone/ai_component.py); [`ai_guard.py`: `validate_extraction`](https://github.com/snikolaherning/Project-2/blob/capstone/ai_guard.py); [real AI evidence](https://github.com/snikolaherning/Project-2/tree/capstone/docs/evidence) |
